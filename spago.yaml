@@ -4,10 +4,14 @@ package:
     - console
     - effect
     - halogen
+    - halogen-hooks
     - prelude
   test:
     main: Test.Main
     dependencies: []
+  build:
+    censorProjectWarnings:
+      - MissingTypeDeclaration
 workspace:
   packageSet:
     registry: 73.3.0
