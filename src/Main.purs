@@ -42,7 +42,7 @@ component = Hooks.component \_ _ -> Hooks.do
       ]
 
 renderSymbols = HH.div [cn "symbols"] $
-  zip (range 1 12) ["Zero", "Ont", "Dan", "Kip", "Quen", "Nohv", "Lon", "Bjor", "Yun", "Vin", "Stug", "Vel"]
+  zip (range 0 11) ["Zero", "Ont", "Dan", "Kip", "Quen", "Nohv", "Lon", "Bjor", "Yun", "Vin", "Stug", "Vel"]
     <#> \(Tuple i name) ->
       HH.div [cn "symbol-container"] [
         HH.div [cn "glyph-container"] [

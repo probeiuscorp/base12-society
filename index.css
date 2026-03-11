@@ -4,6 +4,15 @@ I hate this as much as you. Once I figure out how, I will use tailwindcss.
 
 */
 
+@font-face {
+  src: url('./base12-font/Base12\ Sans-Serif.otf');
+  font-family: "Base 12 Sans-Serif", sans-serif;
+}
+
+:root {
+  font-family: "Base 12 Sans-Serif"
+}
+
 .split-symbols-and-action {
   display: flex;
 }
