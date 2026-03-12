@@ -43,9 +43,34 @@ component = Hooks.component \_ _ -> Hooks.do
       renderExposition
     ]
 
+symbols = [{
+    name: "Zero", transcription: "zi.ɹoʊ"
+  }, {
+    name: "Ont", transcription: "ɑnt"
+  }, {
+    name: "Dan", transcription: "dɛən"
+  }, {
+    name: "Kip", transcription: "kɪp"
+  }, {
+    name: "Quen", transcription: "kwɛn"
+  }, {
+    name: "Nohv", transcription: "noʊv"
+  }, {
+    name: "Lon", transcription: "lɑn"
+  }, {
+    name: "Bjor", transcription: "bjɔɹ"
+  }, {
+    name: "Yun", transcription: "jun"
+  }, {
+    name: "Vin", transcription: "vɪn"
+  }, {
+    name: "Stug", transcription: "stəg"
+  }, {
+    name: "Vel", transcription: "vɛl"
+  }]
 renderSymbols = HH.div [cn "symbols"] $
-  zip (range 0 11) ["Zero", "Ont", "Dan", "Kip", "Quen", "Nohv", "Lon", "Bjor", "Yun", "Vin", "Stug", "Vel"]
-    <#> \(Tuple i name) ->
+  zip (range 0 11) symbols
+    <#> \(Tuple i {name, transcription}) ->
       HH.div [cn "symbol-container"] [
         HH.div [cn "glyph-container"] [
           unsafePartial $
@@ -53,6 +78,9 @@ renderSymbols = HH.div [cn "symbols"] $
         ],
         HH.div [cn "symbol-name-container"] [
           HH.text name
+        ],
+        HH.div [cn "symbol-transcription-container"] [
+          HH.text $ "/" <> transcription <> "/"
         ]
       ]
 
