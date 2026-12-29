@@ -4,10 +4,14 @@ package:
     - console
     - effect
     - prelude
+    - turbine
+    - hareactive
   test:
     main: Test.Main
     dependencies: []
 workspace:
   packageSet:
     registry: 81.6.0
-  extraPackages: {}
+  extraPackages:
+    turbine: 0.1.0
+    hareactive: 0.1.2
