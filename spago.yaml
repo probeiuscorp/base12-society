@@ -1,0 +1,13 @@
+package:
+  name: base12-society
+  dependencies:
+    - console
+    - effect
+    - prelude
+  test:
+    main: Test.Main
+    dependencies: []
+workspace:
+  packageSet:
+    registry: 81.6.0
+  extraPackages: {}

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "purescript-language-server": "^0.18.5",
+    "spago": "^1.0.6"
+  }
+}
